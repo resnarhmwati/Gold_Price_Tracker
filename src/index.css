@@ -1,0 +1,33 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:           #F6F5F2;
+  --surface:      #FFFFFF;
+  --border:       #E8E5DF;
+  --border-light: #F0EDE7;
+  --text-1:       #18170F;
+  --text-2:       #6B6755;
+  --text-3:       #A8A392;
+  --gold:         #B8860B;
+  --gold-light:   #FBF6E9;
+  --gold-mid:     #D4A017;
+  --green:        #2D6A4F;
+  --green-light:  #EAF2ED;
+  --red:          #B83232;
+  --red-light:    #FAEAEA;
+  --shadow:       0 1px 4px rgba(0,0,0,0.07);
+  --radius:       12px;
+  --radius-sm:    8px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text-1);
+  font-family: 'Inter', -apple-system, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+input, select, button { font-family: inherit; font-size: inherit; }
+button { cursor: pointer; }
